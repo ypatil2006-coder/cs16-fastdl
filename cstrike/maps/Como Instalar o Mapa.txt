@@ -1,0 +1,37 @@
+
+
+1 - Faça o download do mapa
+
+2 - O mapa poderá ter vários tipos de arquivos e cada um terá que ser coloca em uma pasta específica, que seriam as seguintes:
+
+Arquivos .bsp - C:\Arquivos de Programas\Valve\cstrike\maps
+Arquivos .txt - C:\Arquivos de Programas\Valve\cstrike\maps
+Arquivos .wav .wmv e .mp3 - C:\Arquivos de Programas\ Valve\cstrike\sound
+Arquivos .mdl - C:\Arquivos de Programas\Valve\cstrike\models Arquivos .tga - C:\Arquivos de Programas\Valve\cstrike\gfx\env Arquivos .spr - C:\Arquivos de Programas\Valve\cstrike\ sprites Arquivos .wad - C:\Arquivos de Programas\Valve\cstrike
+
+Obs: Se seu CS for Steam, os mapas deverão ser colocados no seguinte diretório:
+
+C:\Arquivos de Programas\Steam\steamapps\seuemail\counter-strike\cstrike
+
+ao invéz de: 
+
+C:\Arquivos de Programas\Valve\cstrike 
+
+As pastas de destinos dos arquivos possuem os mesmos nomes. 
+
+
+----------------------------------------------------------------
+
+
+Outra forma mais fácil e rápida de instalar este mapa no seu Counter-Strike 1.6 é copiando
+todos os arquivos e pastas presentes na pasta que você abriu esse arquivo de texto e colando 
+eles na pasta "cstrike". 
+
+Porém, se houver apenas uma arquivo .bsp e um arquivo .txt na pasta, 
+cole eles na pasta cstrike/maps.
+
+Steam: C:\Arquivos de Programas\Steam\steamapps\seuemail\counter-strike\cstrike
+No Steam: C:\Arquivos de Programas\Valve\cstrike 
+ 
+
+------------------------------------------------------------------
